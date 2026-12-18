@@ -75,12 +75,12 @@ padding: 10px;
 
 
 #menu li{
-list-style: none;  /* Quita los puntos de la lista */
-border-left: 5px solid red;
-padding-left: 5px; 
-margin-right: 20px; 
-display: inline-block; 
-justify-content: center; 
+list-style: none;
+    border-left: 5px solid red;
+    padding-left: 5px;
+    margin-right: 20px;
+    display: inline-block;
+  
 
 }
 
