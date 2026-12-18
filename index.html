@@ -1,52 +1,102 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Ejercicios del curso </title>
+    <title>Ejercicios del curso</title>
     <style>
         body {
+            /* Tu fondo de hojas original */
             background-image: url('images.jpg');
             background-repeat: no-repeat;
-            background-size: 100% 100%;
+            background-size: cover; /* Mejor que 100% 100% para que no se deforme */
             background-position: center;
-            width: 100%;
-            min-height: 100vh;
+            background-attachment: fixed;
+
+            /* Tipografía y centrado moderno */
+            font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+            color: #4A3B32;
             margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            text-align: center;
+            color: #3d3126;
+            font-size: 2.2rem;
+            margin-top: 30px;
+            margin-bottom: 20px;
+        }
+
+        /* Tarjeta central semitransparente */
+        .contenedor-practicas {
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 16px;
+            padding: 35px 40px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: 0 10px 25px rgba(100, 80, 60, 0.15);
+            border: 1px solid rgba(190, 160, 120, 0.35);
+            box-sizing: border-box;
+        }
+
+        h2 {
+            color: #a6542e;
+            text-align: center;
+            font-size: 1.5rem;
+            margin-top: 0;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #e8d5b7;
+            padding-bottom: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        ul li a {
+            display: block;
+            text-decoration: none;
+            background-color: #fdfaf5;
+            color: #4A3B32;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            border-left: 5px solid #c99d62;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        ul li a:hover {
+            transform: translateY(-3px);
+            background-color: #ffffff;
+            color: #a6542e;
+            box-shadow: 0 6px 14px rgba(166, 84, 46, 0.15);
+            border-left-color: #a6542e;
         }
     </style>
 </head>
-<body text="#4A3B32" link="#6B4F43" vlink="#6B4F43">
-    <center>
-        <h1>
-            <font face="Segoe UI, Tahoma, Verdana" color="#4A3B32" size="6">
-                Mis prácticas de Lenguaje de Marcas
-            </font>
-        </h1>
-    </center>
+<body>
 
-    <hr>
+    <h1>Mis prácticas de Lenguaje de Marcas</h1>
 
-   
-    <div align="center">
-     
-        <table width="50%">
-            <tr>
-                <td>
-                    <h2>
-                        <font face="Segoe UI, Tahoma, Verdana" color="#CA3519">
-                            Prácticas Realizadas
-                        </font>
-                    </h2>
-                    
-                    <ul type="square">
-                       <li><a href="cvmarta.html">Práctica 1.  Curriculum_basico</a></li>
-                        <li><a href="practica2/index.html">Práctica 2.  5 cosas</a></li>
-                         <li><a href="practica3/index.html">Práctica 3.  5 periodico</a></li>
-                     
-                    </ul>
-                </td>
-            </tr>
-        </table>
+    <div class="contenedor-practicas">
+        <h2>Prácticas Realizadas</h2>
+        <ul>
+            <li><a href="cvmarta.html">Práctica 1. Curriculum básico</a></li>
+            <li><a href="practica2/index.html">Práctica 2. 5 cosas</a></li>
+            <li><a href="practica3/index.html">Práctica 3. Periódico</a></li>
+        </ul>
     </div>
 
 </body>
