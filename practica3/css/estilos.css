@@ -1,9 +1,5 @@
 
 
-*{
-
-}
-
 body {
   margin: 0;
     padding: 0;
@@ -55,8 +51,9 @@ padding: 10px;
 }
 
 #text p {
-  
 }
+  
+
 
 #text p:first-child {
    border-top-left-radius: 30px;
@@ -64,15 +61,15 @@ padding: 10px;
   background-image: url('../images/fondoParrafo.png'); 
    background-repeat: repeat;
    
-   
-}
+  }
+  
 
 #text p:last-child {
  border-bottom-left-radius: 30px;
   border-bottom-right-radius: 30px;
   background-color: #C3C3E5;
-  
 }
+
 #text p:nth-child(2) {
     background-color: #C3C3E5; 
 }
@@ -81,6 +78,7 @@ padding: 10px;
     text-align: center;
     padding: 0;
     margin: 15px 0;
+ }
 
 #menu li{
 list-style: none;
