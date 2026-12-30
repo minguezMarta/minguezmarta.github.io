@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Glowlog</title>
+</head>
+<body>
+   <header>
+    <h1> GlowLog</h1>
+    <p>Crea de forma divertida rutinas personalizadas, aprende a gestionar un neceser con los cosméticos que
+tienes en casa y los nuevos, y detecta  incompatibilidades entre ingredientes activos para evitar ser un reptil con la piel escamada.</p>
+<nav>
+ <ul>
+                <li><a href="#rutina">Mi Rutina</a></li>
+                <li><a href="#neceser">Mi Neceser</a></li>
+                <li><a href="#creador">Creador de magia</a></li>
+            </ul>
+        </nav>
+    </header> 
+    <main>
+        <section id = "rutina">
+            <h2>Rutina de hoy</h2>
+            <p class="subtitulo">"La constancia que hará que la gente sospeche que te has hecho algún retoquito."</p>
+            <div class="contenedor-rutinas">
+                <article class="tarjeta-rutina">
+                    <h3> Mañana</h3>
+                    <ul>
+                        <li><label><input type="checkbox"> Limpiador suave</label></li>
+                        <li><label><input type="checkbox"> Tónico hidratante</label></li>
+                        <li><label><input type="checkbox"> Crema hidratante</label></li>
+                        <li><label><input type="checkbox"> Protector solar</label></li>
+                    </ul>
+                
+              </article>
+
+                <article class="tarjeta-rutina">
+                    <h3> Noche</h3>
+                    
+                    <ul>
+                        <li><label><input type="checkbox"> Limpieza con gel en base aceite </label></li>
+                        <li><label><input type="checkbox"> Limpieza con gel </label></li>
+                        <li><label><input type="checkbox"> Sérum tratamiento</label></li>
+                        <li><label><input type="checkbox"> Crema refuerzo de barrera cutanea</label></li>
+                    </ul>
+               
+        </article>
+           </div>
+           </section>
+                
+               <section id="neceser">
+            <h2>Mi Neceser </h2>
+            <p class="subtitulo">"Todo bajo control para que nada caduque antes de que tus amigas te pidan el link."</p>
+
+            
+            <div class="grid-productos">
+                <article class="tarjeta-producto">
+                   
+                    <h3>Sérum Niacinamida</h3>
+                    <p class="marca">The Ordinary</p>
+                    <p class="tipo">Tratamiento · Noche</p>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <span class="semaforo amarillo">Próximo a vencer</span>
+                    <h3>Tónico Calmante</h3>
+                    <p class="marca">Yinger</p>
+                    <p class="tipo">Tónico · Día / Noche</p>
+                </article>
+
+                <article class="tarjeta-producto">
+                    <span class="semaforo rojo">Caducado</span>
+                    <h3>Crema Hidratante</h3>
+                    <p class="marca">Chanel</p>
+                    <p class="tipo">Hidratación · Día</p>
+                </article>
+            </div>
+        </section>
+            
+            <section id="creador">
+                <h2>Creador de magia</h2>
+                <p class="subtitulo">"Dinos qué te preocupa y prepárate para que te pregunten por ese pedazo de Glow up."</p>
+                <form>
+                    <label for="piel">Mi tipo de piel:</label>
+                <select id="piel">
+                  <option value="seca">Seca</option>
+                    <option value="mixta">Mixta</option>
+                      <option value="grasa">Grasa</option>
+                       <option value="normal">Normal</option>
+                </select>
+                     
+                      <label for="tratamiento">¿Qué quieres tratar?</label>
+            <select id="tratamiento">
+                   <option value="manchas">Manchas</option>
+                   <option value="acne">Acné</option>
+                    <option value="arrugas">Arrugas</option>
+                     <option value="rojeces">Rojeces</option>
+                      <option value="hidratacion">Hidratación</option>
+                     <option value="textura">Textura Irregular</option>
+                    <option value="barrera cutanea">Barrera Cutanea</option>
+                    <option value="contorno">Contorno de Ojos </option>
+                    </select>
+                    <button type="submit">Generar mi rutina</button>
+
+    
+                </form>
+            </section>
+    </main>
+    <footer>
+        <p>GlowLog © 2026 · Proyecto Lenguaje de Marcas By Marta Minguez </p>
+    </footer>
+
+
+</body>
+</html>
